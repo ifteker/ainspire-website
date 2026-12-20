@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme static {
+  /* AInspire brand colours */
+    --color-midnight: #101D35;
+      --color-midnight-deep: #0B1426;
+        --color-midnight-soft: #1A2B4D;
+          --color-electric: #38BDF8;
+            --color-innovation: #8B5CF6;
+              --color-snow: #F8FAFC;
+
+                /* Fonts */
+                  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+                    --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+                      /* Animations */
+                        --animate-float: float 6s ease-in-out infinite;
+                          --animate-fade-up: fade-up 0.7s ease-out both;
+
+                            @keyframes float {
+                                0%, 100% { transform: translateY(0); }
+                                    50% { transform: translateY(-14px); }
+                                      }
+
+                                        @keyframes fade-up {
+                                            from { opacity: 0; transform: translateY(24px); }
+                                                to { opacity: 1; transform: translateY(0); }
+                                                  }
+                                                  }
+
+                                                  @layer base {
+                                                    html {
+                                                        scroll-behavior: smooth;
+                                                            scroll-padding-top: 5rem;
+                                                                -webkit-tap-highlight-color: transparent;
+                                                                  }
+
+                                                                    body {
+                                                                        margin: 0;
+                                                                            background-color: var(--color-snow);
+                                                                                color: var(--color-midnight);
+                                                                                    font-family: var(--font-sans);
+                                                                                        -webkit-font-smoothing: antialiased;
+                                                                                          }
+
+                                                                                            h1, h2, h3, h4 {
+                                                                                                font-family: var(--font-display);
+                                                                                                    letter-spacing: -0.02em;
+                                                                                                      }
+                                                                                                      }
+
+                                                                                                      @utility text-gradient {
+                                                                                                        background-image: linear-gradient(90deg, #38BDF8, #8B5CF6);
+                                                                                                          -webkit-background-clip: text;
+                                                                                                            background-clip: text;
+                                                                                                              color: transparent;
+                                                                                                              }
+
+                                                                                                              @utility bg-grid {
+                                                                                                                background-image:
+                                                                                                                    linear-gradient(rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+                                                                                                                        linear-gradient(90deg, rgba(56, 189, 248, 0.07) 1px, transparent 1px);
+                                                                                                                          background-size: 48px 48px;
+                                                                                                                          }
+
+                                                                                                                          @media (prefers-reduced-motion: reduce) {
+                                                                                                                            html { scroll-behavior: auto; }
+                                                                                                                              * {
+                                                                                                                                  animation-duration: 0.01ms !important;
+                                                                                                                                      animation-iteration-count: 1 !important;
+                                                                                                                                        }
+                                                                                                                                        }
