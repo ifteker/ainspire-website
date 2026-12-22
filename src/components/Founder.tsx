@@ -107,7 +107,7 @@ export default function Founder() {
 
           {founderQuote && (
             <blockquote className="mt-6 rounded-2xl bg-midnight p-6 text-snow">
-              <p className="font-display text-lg leading-relaxed sm:text-xl">
+              <p className="font-display text-lg leading-relaxed italic sm:text-xl">
                 “{founderQuote}”
               </p>
               {founderName && (
