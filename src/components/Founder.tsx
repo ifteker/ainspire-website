@@ -9,7 +9,7 @@ const founderName = 'Ifteker Mazumder'
 
 // Optional: type a short message in the founder's own words between the quotes.
 // It appears as a quote block automatically. Leave empty to hide it.
-const founderQuote = ''
+const founderQuote = 'Technology is best learned by building with it. AInspire is our beginning in Barak Valley, and we want to help students and teachers explore AI, coding and robotics with confidence, and prepare to shape the future rather than watch it arrive.'
 
 const credentials = [
   {
